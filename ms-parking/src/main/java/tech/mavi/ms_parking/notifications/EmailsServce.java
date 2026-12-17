@@ -18,7 +18,7 @@ import java.util.Map;
 public class EmailsServce {
 
     private MailpitClient mailpitClient;
-    String senderEmail = "parkSlotPilot.com";
+    String senderEmail = "noreply@parkslotpilot.com";
     String senderName = "Thierno of parkSlotPilot.com";
 
     public EmailsServce(MailpitClient mailpitClient) {

@@ -1,0 +1,27 @@
+
+logging:
+  level:
+    org.springframework.security: trace
+    tech.mavi: trace
+spring:
+  datasource:
+    username: root
+    password: Dtm10185GMYS
+    url: jdbc:mysql://localhost:3306/db-parking
+  jpa:
+    show-sql: true
+  sql:
+    init:
+      mode: always
+  jackson:
+    default-property-inclusion: non_null
+  ai:
+    openai:
+      api-key: ${OPENAI_API_KEY}
+      chat:
+       model: gpt-6-luna
+       reasoning-effort: "none"
+
+server:
+  servlet:
+    context-path: /api
